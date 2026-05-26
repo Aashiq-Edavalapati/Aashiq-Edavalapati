@@ -82,73 +82,13 @@ while (coding) {
 
 ### 🔧 **FRAMEWORKS & LIBRARIES**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql&perline=8" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,spring,mongodb,mysql&perline=8" />
 </p>
 
 ### 🌐 **TOOLS & PLATFORMS**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,gcp,vercel,eclipse,vite&perline=8" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,gcp,azure,aws,vercel,eclipse,vite&perline=8" />
 </p>
-
----
-
-## **FEATURED PROJECTS**
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🤖 <strong>Gradia</strong> - AI Education Revolution</h3>
-        <a href="https://github.com/tokenomists/Gradia">
-          <img src="https://github.com/user-attachments/assets/8c582995-3033-41c6-bb01-cb69a920423f" width="100%" alt="Gradia"/>
-        </a>
-        <br/><br/>
-        <a href="https://github.com/tokenomists/Gradia">
-          <img src="https://img.shields.io/badge/📋_README-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-        <a href="https://gradia-tokenomists.vercel.app/">
-          <img src="https://img.shields.io/badge/🌐_Live_Demo-Experience_Now-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-        </a>
-        <br/><br/>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff&style=flat"/>
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/AI-FF6B35?style=flat&logo=openai&logoColor=white"/>
-          <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🌾 <strong>AgriChain</strong> - Blockchain Agriculture</h3>
-        <a href="https://github.com/tokenomists/AgriChain">
-          <img src="https://github.com/user-attachments/assets/de006db0-5ce7-4b09-8e9c-d5a4b814c562" width="100%" alt="AgriChain"/>
-        </a>
-        <br/><br/>
-        <a href="https://github.com/tokenomists/AgriChain">
-          <img src="https://img.shields.io/badge/📋_README-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-        <img src="https://img.shields.io/badge/🏆_Award_Winner-3rd_Place-FFD700?style=for-the-badge&logo=trophy&logoColor=black"/>
-        <br/><br/>
-        <p align="center">
-          <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff&style=flat"/>
-          <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-          <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white"/>
-        </p>
-      </div>
-    </td>
-  </tr>  
-</table>
-
-<div align="center">
-
-### 🔍 **EXPLORE ALL PROJECTS**
-
-[![All Repositories](https://img.shields.io/badge/🗂️_View_All_Repositories-Discover_More_Innovation-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aashiq-Edavalapati?tab=repositories)
-
-</div>
 
 ---
 
