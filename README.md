@@ -75,19 +75,24 @@ while (coding) {
 
 <div align="center">
 
-### 💻 **PROGRAMMING LANGUAGES**
+### 💻 **LANGUAGES & MARKUP**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,c,cpp,java,go,haskell&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,c,cpp,java,go,haskell,bash,lua,html,css,md&perline=8" />
 </p>
 
-### 🔧 **FRAMEWORKS & LIBRARIES**
+### 🔧 **FRAMEWORKS, LIBRARIES & RUNTIMES**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,spring,mongodb,mysql&perline=8" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,electron,qt,nodejs,express,spring&perline=8" />
 </p>
 
-### 🌐 **TOOLS & PLATFORMS**
+### 🗄️ **DATABASES & ORMS**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,gcp,azure,aws,vercel,eclipse,vite&perline=8" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,prisma&perline=8" />
+</p>
+
+### 🌐 **CLOUD, DEVOPS & TOOLS**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,nginx,vercel,git,github,linux,arch,vite,vscode,vim,eclipse,postman,obsidian&perline=8" />
 </p>
 
 ---
